@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+# render output and per-job assets
+agent-video/template/out/
+agent-video/template/public/jobs/*
+!agent-video/template/public/jobs/example/
+# approved agent voices live on the server's persistent volume, not in git
+agent-voice/voices/*/

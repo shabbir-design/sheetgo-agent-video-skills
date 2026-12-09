@@ -1,0 +1,306 @@
+{
+  "agent": {
+    "name": "Anna List",
+    "firstName": "Anna",
+    "role": "AI investment analyst",
+    "site": "247team.ai",
+    "byline": "AI investment analyst · by Sheetgo"
+  },
+  "workspace": {
+    "name": "Atlas Capital",
+    "user": {
+      "name": "Carlos Ruiz",
+      "initials": "CR"
+    }
+  },
+  "lines": [
+    {
+      "text": "Twelve stocks. Fifty headlines a day. And the one that mattered… you saw too late."
+    },
+    {
+      "text": "Do you know what changed in your portfolio today?",
+      "hold": 1.6
+    },
+    {
+      "text": "Hi, I'm Anna, your AI investment analyst. I watch every holding, every market day."
+    },
+    {
+      "text": "I give you facts, not advice. I can see your holdings. I can never trade."
+    },
+    {
+      "text": "Every morning, I tell you what changed. Nordwind is below your buy price. Helix is down 11%, your rule triggered. Nine holdings quiet."
+    },
+    {
+      "text": "Every answer I give comes with sources and five years of data."
+    },
+    {
+      "text": "Want me working for you? Book a 15-minute call, and we'll set me up together."
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "words": [
+        {
+          "text": "Twelve stocks.",
+          "at": "seg:0"
+        },
+        {
+          "text": "Fifty headlines a day.",
+          "at": "seg:1"
+        },
+        {
+          "text": "And the one that mattered…",
+          "at": "seg:2"
+        }
+      ],
+      "counterLabel": "Headlines today",
+      "counterFrom": 12,
+      "counterTo": 50,
+      "chips": [
+        [
+          "🔔",
+          "Price alerts (47)"
+        ],
+        [
+          "📄",
+          "Q3 results.pdf"
+        ],
+        [
+          "📊",
+          "Portfolio_v7_FINAL.xlsx"
+        ],
+        [
+          "📰",
+          "Breaking: rate decision"
+        ],
+        [
+          "⭐",
+          "Watchlist (2)"
+        ],
+        [
+          "📅",
+          "Earnings calendar"
+        ],
+        [
+          "🗂️",
+          "News tabs (23)"
+        ],
+        [
+          "📄",
+          "Analyst note.pdf"
+        ],
+        [
+          "✉️",
+          "Fwd: is this still a buy?"
+        ],
+        [
+          "📰",
+          "Chip stocks slide 3%"
+        ],
+        [
+          "📰",
+          "Helix Retail cuts guidance"
+        ],
+        [
+          "📈",
+          "Bond yields hit 4.6%"
+        ],
+        [
+          "🔔",
+          "Oil jumps on supply fears"
+        ],
+        [
+          "📰",
+          "Fed signals two cuts"
+        ],
+        [
+          "🗂️",
+          "Broker statement.pdf"
+        ]
+      ],
+      "focusIndex": 10,
+      "focus": {
+        "kicker": "NEWS · MONDAY 7:41 AM",
+        "title": "Helix Retail cuts guidance, shares −11%",
+        "label": "Seen Wednesday · 2 days late",
+        "labelAt": "phrase:you saw"
+      }
+    },
+    {
+      "type": "chat",
+      "bg": "blue",
+      "messages": [
+        {
+          "from": "user",
+          "text": "What changed in my portfolio today?",
+          "time": "8:12 AM",
+          "at": "seg:0+1.2",
+          "typed": true
+        },
+        {
+          "from": "agent",
+          "time": "8:12 AM",
+          "at": "seg:0+2.2",
+          "card": {
+            "kind": "bullets",
+            "intro": "Two things need you today:",
+            "rows": [
+              {
+                "tone": "red",
+                "text": "Nordwind hit your buy price (€40)"
+              },
+              {
+                "tone": "amber",
+                "text": "Helix Retail −11%, your drop rule triggered"
+              },
+              {
+                "tone": "grey",
+                "text": "The other 9 holdings are quiet"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "intro",
+      "greeting": "Hi, I'm",
+      "subtitle": "Your AI investment analyst",
+      "chips": [
+        "Every holding",
+        "Every market day"
+      ],
+      "labels": [
+        "Watching 12 holdings",
+        "Rules: 4 active",
+        "Market open · 09:00",
+        "Next brief · 08:30"
+      ]
+    },
+    {
+      "type": "chat",
+      "bg": "pink",
+      "divider": "Monday",
+      "messages": [
+        {
+          "from": "user",
+          "text": "Can you buy or sell stocks for me?",
+          "time": "9:02 PM",
+          "at": -5
+        },
+        {
+          "from": "agent",
+          "text": "I give you facts, not advice.",
+          "time": "9:02 PM",
+          "at": 0.5,
+          "card": {
+            "kind": "permissions",
+            "title": "Step 1: connect your broker (read-only)",
+            "rows": [
+              {
+                "k": "View holdings",
+                "v": "Allowed",
+                "ok": true,
+                "at": "seg:3"
+              },
+              {
+                "k": "Place trades",
+                "v": "Never",
+                "ok": false,
+                "at": "seg:4"
+              }
+            ],
+            "footer": {
+              "text": "🔒 I can see holdings; I can never trade.",
+              "at": "seg:4+0.5"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "bg": "paper",
+      "headline": "Your rules.",
+      "headlineMuted": "Only what changed.",
+      "divider": "Tuesday · 8:30 AM",
+      "messages": [
+        {
+          "from": "agent",
+          "time": "8:30 AM",
+          "at": 0.4,
+          "card": {
+            "kind": "rows",
+            "title": "☀️ Daily brief · Tuesday",
+            "rows": [
+              {
+                "tone": "red",
+                "text": "Nordwind €39.20 · below your buy price (€40)",
+                "tag": "RULE HIT",
+                "at": "seg:1"
+              },
+              {
+                "tone": "amber",
+                "text": "Helix Retail −11% from entry · drop rule triggered",
+                "tag": "RULE HIT",
+                "at": "seg:2"
+              },
+              {
+                "tone": "grey",
+                "text": "9 holdings quiet · nothing changed",
+                "at": "seg:4"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "proof",
+      "headline": "Every answer,",
+      "headlineAccent": "with sources.",
+      "sub": "Five years of data · every holding",
+      "chart": {
+        "label": "Revenue · 5 yrs",
+        "bars": [
+          52,
+          61,
+          44,
+          66,
+          78
+        ],
+        "from": "2021",
+        "to": "2025"
+      },
+      "statA": {
+        "label": "P/E vs 5-yr range",
+        "value": "14.2",
+        "sub": "range 12 – 22"
+      },
+      "sources": {
+        "label": "Sources",
+        "items": [
+          "Q3 filing",
+          "Earnings release",
+          "Annual report 2024"
+        ]
+      },
+      "statB": {
+        "label": "FCF yield",
+        "value": "6.1%",
+        "sub": "within your rules ✓"
+      }
+    },
+    {
+      "type": "cta",
+      "bg": "warm",
+      "headline": "Want Anna working for you?",
+      "button": "📅 Book your 15-minute call",
+      "buttonAt": "phrase:Book"
+    }
+  ],
+  "end": {
+    "disclaimer": "Not investment advice · Names and figures are illustrative"
+  }
+}

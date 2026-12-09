@@ -1,0 +1,33 @@
+{
+  "voice": false,
+  "agent": {"name": "Anna List", "firstName": "Anna", "role": "AI investment analyst", "photo": "jobs/example/agent.png", "site": "247team.ai", "byline": "AI investment analyst · by Sheetgo"},
+  "workspace": {"name": "Atlas Capital", "user": {"name": "Carlos Ruiz", "initials": "CR"}},
+  "lines": [
+    {"text": "You bought it for a reason. Is that reason still true?", "file": "", "dur": 4.2},
+    {"text": "Ask me. I check your thesis against every new filing, and I show the evidence against you first.", "file": "", "dur": 6.0, "hold": 1.2},
+    {"text": "No more digging through reports on a Sunday night.", "file": "", "dur": 4.6},
+    {"text": "Write your thesis once. I watch filings and news every day. When something challenges it, you hear it first.", "file": "", "dur": 7.0},
+    {"text": "Facts, not verdicts. You decide.", "file": "", "dur": 3.0},
+    {"text": "Want me testing your theses? Book a fifteen-minute call.", "file": "", "dur": 4.4}
+  ],
+  "scenes": [
+    {"type": "statement", "bg": "paper", "label": "Thesis tracking", "lines": [{"text": "You bought it for a reason.", "at": 0.0}, {"text": "Is it still true?", "at": 2.1, "accent": true}]},
+    {"type": "chat", "bg": "blue", "messages": [
+      {"from": "user", "text": "Is my thesis on Orbis Travel still valid?", "time": "7:58 AM", "at": 1.6, "typed": true},
+      {"from": "agent", "time": "7:58 AM", "at": 2.8, "card": {"kind": "rows", "title": "Thesis: \"travel demand stays strong\"", "rows": [
+        {"tone": "red", "text": "Against: 2027 guidance cut (Q3 filing)", "tag": "EVIDENCE AGAINST", "at": 3.8},
+        {"tone": "amber", "text": "Against: bookings −6% vs last year", "tag": "EVIDENCE AGAINST", "at": 4.5},
+        {"tone": "green", "text": "For: margins at a 5-year high", "tag": "SUPPORTS", "at": 5.2}
+      ]}}
+    ]},
+    {"type": "beforeafter", "bg": "paper", "before": {"title": "Sunday night, by hand", "items": ["12 annual reports", "News tabs everywhere", "Easy to miss the bad news"]}, "after": {"title": "With Anna", "items": ["One question in Slack", "Every source linked", "Evidence against comes first"]}, "switchAt": 1.8},
+    {"type": "steps", "bg": "paper", "headline": "How thesis tracking works", "steps": [
+      {"icon": "✍️", "title": "Write it once", "text": "Your thesis, in your words.", "at": 0.3},
+      {"icon": "📰", "title": "I watch daily", "text": "Filings, results and news.", "at": 2.0},
+      {"icon": "⚠️", "title": "You hear it first", "text": "When facts challenge it.", "at": 4.6}
+    ]},
+    {"type": "statement", "bg": "dark", "lines": [{"text": "Facts, not verdicts.", "at": 0.0}, {"text": "You decide.", "at": 1.6, "accent": true}]},
+    {"type": "cta", "bg": "warm", "headline": "Want Anna testing your theses?", "button": "📅 Book your 15-minute call", "buttonAt": 1.9}
+  ],
+  "end": {"disclaimer": "Not investment advice · Names and figures are illustrative"}
+}
