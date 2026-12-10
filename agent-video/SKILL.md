@@ -7,16 +7,18 @@ description: Make short marketing videos (9:16 MP4 by default, 16:9 on request) 
 
 Output: `video-9x16.mp4` (vertical, the default format), plus `video-16x9.mp4` only when someone asks for landscape. 20-50 s, the agent's own voice, burned-in captions. The template is `template/` (Remotion): a video is a list of scenes from a **scene library** (hook, statement, chat, intro, steps, beforeafter, proof, cta) and everything on screen comes from one props file. The story is designed fresh for every brief; the look, voice and quality stay consistent.
 
-## Google Drive access (read-only, three folders)
-Agent assets live in the Solutions Team shared drive > Sheetgo Agents > one folder per agent. Inside an agent's folder, open ONLY these three folders:
-- **Voice**: the voice details doc (ElevenLabs voice ID, description, approval) and the voice sample (`voice_preview_<agent name>.mp3`)
-- **CVs**: the agent's CV
-- **Profile pictures**: the agent's photo
+## Agent assets (read-only, from the assets repo)
+Every agent's approved assets live in the private GitHub repo **Sheetgo/sheetgo-agent-assets**, one folder per agent:
+- `agents/<agent-slug>/voice.json`: ElevenLabs voice ID, voice description, approval
+- `agents/<agent-slug>/voice_preview.mp3`: the approved voice sample
+- `agents/<agent-slug>/cv.pdf`: the agent's CV
+- `agents/<agent-slug>/profile.png` or `profile.jpg`: the agent's photo
 
 Rules:
-- **View only.** Read and download copies; never create, edit, rename, move, upload to, share, comment on or delete anything in Drive. Work on downloaded copies inside this skill's own folder.
-- **No other folders or files**, even inside the same agent folder (Card, Files, Marketplace listings doc, other agents' or teams' folders), and no Drive search outside these three folders. If something needed isn't in them, ask the approver to put it there or send it.
-- If access is refused, stop and tell the approver which of the three folders you need; don't look for another route.
+- **Read only.** Clone or pull it with the read-only token you were given, then copy what you need into this skill's own folder and work on the copies. Never commit, push, open pull requests or issues, or change anything in that repo.
+- **Use only this repo for agent assets.** Don't go to Google Drive or any other source for them. If the agent's folder or a file is missing, ask the approver to add it to the repo.
+- CVs are Sheetgo confidential: use them to understand the agent, never attach, quote at length or post them anywhere.
+- If access is refused, stop and tell the approver; don't look for another route.
 
 ## Workflow
 
