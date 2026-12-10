@@ -7,6 +7,17 @@ description: Generate spoken voice lines for a Sheetgo AI agent (Anna List, Pip 
 
 Every agent has ONE approved voice profile in `voices/<agent-slug>/` (`ref.wav` + `voice.json`). All lines are cloned from that reference, so the agent sounds the same in every video.
 
+## Google Drive access (read-only, three folders)
+Agent assets live in the Solutions Team shared drive > Sheetgo Agents > one folder per agent. Inside an agent's folder, open ONLY these three folders:
+- **Voice**: the voice details doc (ElevenLabs voice ID, description, approval) and the voice sample (`voice_preview_<agent name>.mp3`)
+- **CVs**: the agent's CV
+- **Profile pictures**: the agent's photo
+
+Rules:
+- **View only.** Read and download copies; never create, edit, rename, move, upload to, share, comment on or delete anything in Drive. Work on downloaded copies inside this skill's own folder.
+- **No other folders or files**, even inside the same agent folder (Card, Files, Marketplace listings doc, other agents' or teams' folders), and no Drive search outside these three folders. If something needed isn't in them, ask the approver to put it there or send it.
+- If access is refused, stop and tell the approver which of the three folders you need; don't look for another route.
+
 ## First-time server setup
 `bash scripts/setup.sh` (add `--design` to also install the VoiceDesign model). Needs `ffmpeg` and `sox` from apt and Python 3.10+. Models go to `$QWEN_TTS_MODELS` (default `/opt/qwen-tts-models`). Runs on CPU; no GPU needed, it is just slower (expect tens of seconds per line; check the timing it prints).
 
